@@ -5,7 +5,7 @@ icon: /assets/aquatrace/app-icon.svg
 lang: zh-Hant
 alt_url: /en/aquatrace/privacy/
 version: 1.0
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 本政策說明「補水小記」（以下稱本 App）如何處理你的資料。
@@ -80,4 +80,4 @@ updated: 2026-12-08
 
 ## 修訂紀錄
 
-- **1.0（2026-12-08）**：初版。
+- **1.0（2026-12-10）**：初版。

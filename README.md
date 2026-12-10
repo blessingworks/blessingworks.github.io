@@ -2,7 +2,7 @@
 
 **網站：<https://blessingworks.github.io/>**（[English](https://blessingworks.github.io/en/)）
 
-## 補水小記 AquaTrace
+## 補水小記 Cup Diary
 
 | 頁面 | 中文 | English |
 |---|---|---|
